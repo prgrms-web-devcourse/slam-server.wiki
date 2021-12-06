@@ -7,7 +7,7 @@
 |refactor|코드 리팩토링에 대한 커밋(기능변경X, 코드변경O)|
 
 ```
- feat: 커밋메시지
+ feat : 커밋메시지
 ```
 
 ## PR Convention
